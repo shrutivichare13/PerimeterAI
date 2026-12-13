@@ -1,0 +1,6 @@
+streamlit>=1.38
+pandas>=2.0
+opencv-python>=4.9
+ollama>=0.3
+# optional object detection (large download, CPU works fine):
+# ultralytics>=8.3

@@ -1,0 +1,5 @@
+Timestamp,Drone ID,Altitude,Speed,Battery
+10:00:00,DRONE_01,30 m,5 m/s,95%
+10:00:05,DRONE_01,32 m,6 m/s,93%
+10:00:15,DRONE_01,45 m,18 m/s,88%
+10:00:30,DRONE_01,40 m,7 m/s,15%
